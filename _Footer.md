@@ -1,0 +1,1 @@
+Developed and maintained by _Marc Escandell Mari_. Get in touch by emailing at marcescandellmari@gmail.com.
